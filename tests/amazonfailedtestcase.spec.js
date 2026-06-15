@@ -1,6 +1,6 @@
 import {test} from '@playwright/test'
 
-test('1task', async ({page}) => {
+test('3task', async ({page}) => {
 
     await page.goto('https://www.amazon.com/')
     await page.locator('//input[@placeholder="Amazon durchsuchen"]').fill('iphone')
